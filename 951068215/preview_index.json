@@ -1,7 +1,7 @@
 {
   "qq_number": "263589658",
   "group_number": "951068215",
-  "updated_at": "2026-11-03T15:47:32+00:00",
+  "updated_at": "2026-12-05T14:50:48+00:00",
   "skins": [
     {
       "name": "安静の混永百度327",
@@ -1753,6 +1753,13 @@
       "thumb": "安静の混永百度361.bdi_py_26_light_thumb.png",
       "full": "安静の混永百度361.bdi_py_26_light_thumb.png",
       "file_id": "de54521a860a2a5200137d6f50fbdb06"
+    },
+    {
+      "name": "安静の混永百度339",
+      "file": "安静の混永百度339.bdi",
+      "thumb": "安静の混永百度339.bdi_py_26_light_thumb.png",
+      "full": "安静の混永百度339.bdi_py_26_light_thumb.png",
+      "file_id": "a37d2ed32309035801e29c27e97c5176"
     }
   ]
 }
